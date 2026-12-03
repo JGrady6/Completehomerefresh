@@ -1148,7 +1148,14 @@
       <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100 shadow-sm">
         <h2 class="font-heading text-2xl font-bold text-gray-900 mb-2">Request a Free Estimate</h2>
         <p class="text-gray-500 text-sm mb-7">Fill out the form below and Nachelle will be in touch shortly to schedule your free on-site estimate.</p>
-        <form action="https://formspree.io/f/mvzvvkyl" method="POST" class="space-y-5">
+        <form action="https://crm.completehomerefresh.com/api/public/website-form" method="POST" class="space-y-5">
+              <!-- Spam guards: people never see these. -->
+              <input type="hidden" name="page" value="/">
+              <input type="hidden" name="form_started" value="" class="js-form-started">
+              <div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden">
+                <label for="company-website-home">Leave this empty</label>
+                <input type="text" id="company-website-home" name="company_website" tabindex="-1" autocomplete="off">
+              </div>
           <div class="grid grid-cols-2 gap-4">
             <div>
               <label class="form-label" for="first-name">First Name <span class="text-red-500">*</span></label>
@@ -1334,5 +1341,10 @@
 </script>
 
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script><script defer src="/_vercel/insights/script.js"></script>
+
+<script>
+  // Records when the form was opened, so the CRM can tell people from bots that fill it in instantly.
+  document.querySelectorAll(".js-form-started").forEach(function (el) { el.value = String(Date.now()); });
+</script>
 </body>
 </html>

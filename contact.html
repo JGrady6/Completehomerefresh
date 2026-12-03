@@ -171,7 +171,15 @@
           <div class="bg-gray-50 rounded-2xl p-8 border border-gray-100">
             <h2 class="font-heading text-2xl font-bold text-gray-900 mb-2">Request a Free Estimate</h2>
             <p class="text-gray-500 text-sm mb-7">Fill out the form below and Nachelle will be in touch shortly to schedule your free on-site estimate.</p>
-            <form action="https://formspree.io/f/mvzvvkyl" method="POST" class="space-y-5">
+            <div id="form-error" class="hidden mb-6 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-700">Sorry, your request didn't go through. Please try again, or call or text Nachelle directly.</div>
+            <form action="https://crm.completehomerefresh.com/api/public/website-form" method="POST" class="space-y-5">
+              <!-- Spam guards: people never see these. -->
+              <input type="hidden" name="page" value="/contact">
+              <input type="hidden" name="form_started" value="" class="js-form-started">
+              <div aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden">
+                <label for="company-website-contact">Leave this empty</label>
+                <input type="text" id="company-website-contact" name="company_website" tabindex="-1" autocomplete="off">
+              </div>
               <div class="grid grid-cols-2 gap-4">
                 <div>
                   <label class="form-label" for="first-name">First Name <span class="text-red-500">*</span></label>
@@ -331,5 +339,16 @@
     window.addEventListener('scroll',function(){document.querySelector('nav').style.boxShadow=window.scrollY>10?'0 2px 20px rgba(0,0,0,.5)':''});
   </script>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments);};</script><script defer src="/_vercel/insights/script.js"></script>
+
+<script>
+  // Records when the form was opened, so the CRM can tell people from bots that fill it in instantly.
+  document.querySelectorAll(".js-form-started").forEach(function (el) { el.value = String(Date.now()); });
+</script>
+<script>
+  // Shown only if the CRM could not take the request.
+  if (new URLSearchParams(location.search).get("form") === "error") {
+    var box = document.getElementById("form-error"); if (box) box.classList.remove("hidden");
+  }
+</script>
 </body>
 </html>
