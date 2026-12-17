@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "dependencies": {
-    "@vercel/oidc": "3.8.10",
+    "@vercel/oidc": "5.0.1",
     "botid": "1.5.14"
   }
 }
