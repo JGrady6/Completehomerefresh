@@ -1,6 +1,6 @@
 # Complete Home Refresh
 
-> Complete Home Refresh is Nachelle Kershner's home services business in the Tampa Bay area of Florida. Nachelle travels to the customer across Hillsborough, Pinellas and Pasco Counties (there is no storefront). Services: commercial cleaning, curb appeal, custom closets, estate clean-outs, home organization, home staging, interior and exterior painting, pre-listing prep for home sellers and real estate agents, pressure washing, tile and flooring removal, and vendor services for property managers. In business since 2018. Insured. On-site estimates are free.
+> Complete Home Refresh is Nachelle Kershner's home services business in the Tampa Bay area of Florida. Nachelle travels to the customer across Hillsborough, Pinellas and Pasco Counties (there is no storefront). Services: commercial cleaning, curb appeal, custom closets, estate clean-outs, gutter cleaning, home organization, home staging, interior and exterior painting, pre-listing prep for home sellers and real estate agents, pressure washing, tile and flooring removal, and vendor services for property managers. In business since 2018. Insured. On-site estimates are free.
 
 ## Contact
 
@@ -28,6 +28,7 @@ Hillsborough, Pasco and Pinellas Counties, including Brandon, Clearwater, Dunedi
 - [Commercial Cleaning](https://www.completehomerefresh.com/services/commercial-cleaning)
 - [Custom Closets](https://www.completehomerefresh.com/services/custom-closets)
 - [Estate Clean-Outs](https://www.completehomerefresh.com/services/estate-cleanouts)
+- [Gutter Cleaning](https://www.completehomerefresh.com/services/gutter-cleaning)
 - [Home Organization](https://www.completehomerefresh.com/services/organization)
 - [Interior and Exterior Painting](https://www.completehomerefresh.com/services/painting)
 - [Pre-Listing Prep Package (curb appeal, deep cleaning, painting, pressure washing, staging)](https://www.completehomerefresh.com/services/pre-listing-package)
