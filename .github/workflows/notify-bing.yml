@@ -3,6 +3,7 @@ on:
   push:
     branches: [main]
     paths: ['**.html', 'sitemap.xml']
+  workflow_dispatch: # manual run sends every page in the sitemap
 jobs:
   indexnow:
     runs-on: ubuntu-latest
@@ -10,7 +11,8 @@ jobs:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
       - name: Wait for the site to deploy
+        if: github.event_name == 'push'
         run: sleep 120
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - run: node scripts/notify-bing.mjs
+      - run: node scripts/notify-bing.mjs ${{ github.event_name == 'workflow_dispatch' && '--all' || '' }}
